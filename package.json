@@ -1,14 +1,27 @@
 {
-  "name": "my-app",
+  "name": "webstudio",
   "private": true,
+  "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "acdev dev",
-    "build": "acdev build",
-    "check": "acdev check"
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "acde:dev": "acdev dev",
+    "acde:build": "acdev build",
+    "acde:check": "acdev check"
+  },
+  "dependencies": {
+    "vue": "^3.5.46"
   },
   "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "@vue/tsconfig": "^0.9.1",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.0",
+    "vue-tsc": "^3.3.14",
     "@acde/api": "file:./.acde-sdk"
   },
-  "packageManager": "bun@1.4.5"
+  "packageManager": "bun@1.4.0"
 }
